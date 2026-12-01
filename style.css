@@ -825,6 +825,10 @@ dialog::backdrop { background: rgba(8, 15, 28, .45); backdrop-filter: blur(2px);
 .photo-dialog-close:hover { background: rgba(8, 15, 28, .75); }
 .photo-dialog-close .icon { width: 18px; height: 18px; }
 .post .post-body blockquote { margin: 0; padding: 4px 0 4px 20px; border-left: 1px solid var(--hairline-strong); color: var(--ink-2); font-style: italic; }
+.post .post-body blockquote .quote-by { margin-top: 6px; font-style: normal; font-size: .92rem; color: var(--ink-3); }
+.post .post-body .post-figure { margin: 10px 0; }
+.post .post-body mtext.math-label { font-size: .6em; font-style: normal; color: var(--ink-3); padding-top: 4px; }
+@media (max-width: 480px) { .post .post-body p math.post-math-wide { font-size: 1em; } }
 
 @media (max-width: 980px) {
   .tile-ik { grid-column: span 2; }
