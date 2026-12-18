@@ -829,6 +829,8 @@ dialog::backdrop { background: rgba(8, 15, 28, .45); backdrop-filter: blur(2px);
 .post .post-body .post-figure { margin: 10px 0; }
 .post .post-body mtext.math-label { font-size: .6em; font-style: normal; color: var(--ink-3); padding-top: 4px; }
 @media (max-width: 480px) { .post .post-body p math.post-math-wide { font-size: 1em; } }
+.post .post-body p.post-example { border-left: 3px solid var(--tint-quant-ink); padding-left: 18px; margin-left: 2px; }
+.post .post-body p.post-example > b:first-child { color: var(--tint-quant-ink); }
 
 @media (max-width: 980px) {
   .tile-ik { grid-column: span 2; }
